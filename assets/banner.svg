@@ -33,11 +33,11 @@
       @keyframes pulse { 0%,100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
       .wave { stroke-dasharray: 1400; animation: draw 3.2s ease-out both; }
       @keyframes draw { from { stroke-dashoffset: 1400; } }
-      .fadein { animation: fade 1s ease-out both; }
+      .fadein { }
       @keyframes fade { from { opacity: 0; } }
       .cursor { animation: blink 1s step-end infinite; }
       @keyframes blink { 50% { opacity: 0; } }
-      .tok { animation: fade .4s ease-out both; }
+      .tok { }
     </style>
   </defs>
 
