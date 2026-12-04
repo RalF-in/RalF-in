@@ -37,7 +37,7 @@ The planogram project was built for CSE437 with AI coding assistants. I set the 
 |---|---|---|
 | [Caffe-Management-System](https://github.com/RalF-in/Caffe-Management-System) | Menu, orders, billing and admin control for a cafe, stored in files | C |
 | [RMG-Management-System](https://github.com/RalF-in/RMG-Management-System) | Fabric, supplier and order management for a garments business | Java |
-| [S.M.A.R.T](https://github.com/RalF-in/S.M.A.R.T) | Shell scripts that monitor a system and track resource use | Bash |
+| [Strings_kapjhap_C](https://github.com/RalF-in/Strings_kapjhap_C) | 21 string-handling programs, mostly written without `string.h` | C |
 | [OS-Algorithms](https://github.com/RalF-in/OS-Algorithms) | Operating-systems algorithms from my CSE324 lab evaluation | C |
 
 </details>
