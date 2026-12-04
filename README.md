@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Roshaed Al Fardin: CSE student at Daffodil International University working on Bangla NLP, transformers and computer vision" width="100%">
+  <img src="assets/banner.svg" alt="Roshaed Al Fardin: CSE graduate from Daffodil International University working on Bangla NLP, transformers and machine learning" width="100%">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=RalF-in&style=for-the-badge&color=0f172a&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-I'm a final-year CSE student in Dhaka, working toward becoming an ML engineer. Most of my time goes into NLP for Bangla: how well pretrained transformers hold up when the test data comes from a domain they never saw in training, and how much accuracy you lose by picking a smaller, faster model.
+I'm a fresh CSE graduate from Daffodil International University, based in Dhaka and working toward becoming an ML engineer. Most of my time goes into NLP for Bangla: how well pretrained transformers hold up when the test data comes from a domain they never saw in training, and how much accuracy you lose by picking a smaller, faster model.
 
 ## Research
 

@@ -85,12 +85,12 @@
         &gt; aspiring ML engineer<tspan class="cursor">_</tspan>
       </text>
       <text x="58" y="150" font-size="62" font-weight="700" fill="url(#name)" class="fadein" style="animation-delay:.2s">Roshaed Al Fardin</text>
-      <text x="60" y="194" font-size="22" fill="#cbd5e1" class="fadein" style="animation-delay:.5s">CSE student at Daffodil International University</text>
+      <text x="60" y="194" font-size="22" fill="#cbd5e1" class="fadein" style="animation-delay:.5s">CSE graduate, Daffodil International University</text>
       <g class="mono" font-size="14">
         <g class="tok" style="animation-delay:1.0s"><rect x="60"  y="212" width="118" height="28" rx="14" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.5"/><text x="119" y="231" text-anchor="middle" fill="#5eead4">Bangla NLP</text></g>
         <g class="tok" style="animation-delay:1.2s"><rect x="190" y="212" width="132" height="28" rx="14" fill="#93c5fd" fill-opacity="0.12" stroke="#93c5fd" stroke-opacity="0.5"/><text x="256" y="231" text-anchor="middle" fill="#93c5fd">Transformers</text></g>
-        <g class="tok" style="animation-delay:1.4s"><rect x="334" y="212" width="160" height="28" rx="14" fill="#f0abfc" fill-opacity="0.12" stroke="#f0abfc" stroke-opacity="0.5"/><text x="414" y="231" text-anchor="middle" fill="#f0abfc">Computer Vision</text></g>
-        <g class="tok" style="animation-delay:1.6s"><rect x="506" y="212" width="70"  height="28" rx="14" fill="#fcd34d" fill-opacity="0.12" stroke="#fcd34d" stroke-opacity="0.5"/><text x="541" y="231" text-anchor="middle" fill="#fcd34d">SQL</text></g>
+        <g class="tok" style="animation-delay:1.4s"><rect x="334" y="212" width="172" height="28" rx="14" fill="#f0abfc" fill-opacity="0.12" stroke="#f0abfc" stroke-opacity="0.5"/><text x="420" y="231" text-anchor="middle" fill="#f0abfc">Machine Learning</text></g>
+        <g class="tok" style="animation-delay:1.6s"><rect x="518" y="212" width="70"  height="28" rx="14" fill="#fcd34d" fill-opacity="0.12" stroke="#fcd34d" stroke-opacity="0.5"/><text x="553" y="231" text-anchor="middle" fill="#fcd34d">SQL</text></g>
       </g>
       <text x="1140" y="290" text-anchor="end" class="mono" font-size="13" fill="#64748b">Dhaka, Bangladesh</text>
     </g>
