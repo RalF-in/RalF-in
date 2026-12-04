@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0d2a2e"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+    <style>
+      .s{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+      .m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .flow{stroke-dasharray:6 8;animation:mv 1.2s linear infinite}
+      @keyframes mv{to{stroke-dashoffset:-14}}
+      .dot{animation:pl 2.4s ease-in-out infinite}
+      @keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="url(#bg)" stroke="#1e293b"/>
+
+  <text class="m" x="36" y="42" font-size="12" letter-spacing="1.5" fill="#5eead4">HOW THE FYDP EXPERIMENT WORKS</text>
+
+  <!-- corpus -->
+  <g class="s">
+    <rect x="36" y="80" width="230" height="170" rx="12" fill="#5eead4" fill-opacity="0.07" stroke="#5eead4" stroke-opacity="0.4"/>
+    <text x="151" y="110" text-anchor="middle" font-size="17" font-weight="700" fill="#f1f5f9">Bangla comment corpus</text>
+    <text x="151" y="134" text-anchor="middle" font-size="13" fill="#94a3b8">labelled for sentiment,</text>
+    <text x="151" y="152" text-anchor="middle" font-size="13" fill="#94a3b8">tagged by domain + source</text>
+    <g class="m" font-size="12">
+      <rect x="58"  y="180" width="86" height="26" rx="6" fill="#5eead4" fill-opacity="0.18"/><text x="101" y="197" text-anchor="middle" fill="#5eead4">domain A</text>
+      <rect x="158" y="180" width="86" height="26" rx="6" fill="#93c5fd" fill-opacity="0.18"/><text x="201" y="197" text-anchor="middle" fill="#93c5fd">domain B</text>
+      <rect x="58"  y="214" width="86" height="26" rx="6" fill="#f0abfc" fill-opacity="0.18"/><text x="101" y="231" text-anchor="middle" fill="#f0abfc">domain C</text>
+      <text x="201" y="231" text-anchor="middle" fill="#64748b">…</text>
+    </g>
+  </g>
+
+  <path class="flow" d="M272 165 H 340" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <text class="m" x="306" y="154" text-anchor="middle" font-size="11" fill="#64748b">train</text>
+
+  <!-- models -->
+  <g class="s">
+    <rect x="350" y="62" width="300" height="206" rx="12" fill="#ffffff" fill-opacity="0.03" stroke="#334155"/>
+    <text x="500" y="90" text-anchor="middle" font-size="13" class="m" fill="#94a3b8">4 transformers</text>
+    <g font-size="15" font-weight="600">
+      <rect x="372" y="104" width="256" height="34" rx="8" fill="#0b1020" stroke="#5eead4" stroke-opacity="0.5"/>
+      <text x="390" y="126" fill="#e2e8f0">BanglaBERT</text><text x="610" y="126" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">monolingual</text>
+      <rect x="372" y="144" width="256" height="34" rx="8" fill="#0b1020" stroke="#93c5fd" stroke-opacity="0.5"/>
+      <text x="390" y="166" fill="#e2e8f0">mBERT</text><text x="610" y="166" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual</text>
+      <rect x="372" y="184" width="256" height="34" rx="8" fill="#0b1020" stroke="#93c5fd" stroke-opacity="0.5"/>
+      <text x="390" y="206" fill="#e2e8f0">XLM-R base</text><text x="610" y="206" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual</text>
+      <rect x="372" y="224" width="256" height="34" rx="8" fill="#0b1020" stroke="#f0abfc" stroke-opacity="0.5"/>
+      <text x="390" y="246" fill="#e2e8f0">DistilBERT</text><text x="610" y="246" text-anchor="end" class="m" font-size="11" font-weight="400" fill="#64748b">multilingual · small</text>
+    </g>
+  </g>
+
+  <path class="flow" d="M656 120 C 700 120, 700 105, 744 105" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <path class="flow" d="M656 210 C 700 210, 700 225, 744 225" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- evaluations -->
+  <g class="s">
+    <rect x="754" y="70" width="200" height="70" rx="12" fill="#5eead4" fill-opacity="0.07" stroke="#5eead4" stroke-opacity="0.4"/>
+    <text x="854" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">In-domain test</text>
+    <text x="854" y="122" text-anchor="middle" font-size="12.5" fill="#94a3b8">same domain as training</text>
+    <rect x="754" y="190" width="200" height="70" rx="12" fill="#f0abfc" fill-opacity="0.07" stroke="#f0abfc" stroke-opacity="0.4"/>
+    <text x="854" y="220" text-anchor="middle" font-size="15" font-weight="700" fill="#f1f5f9">Cross-domain test</text>
+    <text x="854" y="242" text-anchor="middle" font-size="12.5" fill="#94a3b8">domains never seen</text>
+  </g>
+
+  <path class="flow" d="M960 105 C 990 105, 990 165, 1010 165" stroke="#64748b" stroke-width="2" fill="none"/>
+  <path class="flow" d="M960 225 C 990 225, 990 165, 1010 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+
+  <!-- trade-off plot -->
+  <g class="s">
+    <rect x="1016" y="70" width="150" height="190" rx="12" fill="#ffffff" fill-opacity="0.03" stroke="#334155"/>
+    <text x="1091" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#f1f5f9">Trade-off</text><text class="m" x="1091" y="108" text-anchor="middle" font-size="9.5" fill="#64748b">results in the paper</text>
+    <line x1="1038" y1="230" x2="1150" y2="230" stroke="#475569"/>
+    <line x1="1038" y1="230" x2="1038" y2="118" stroke="#475569"/>
+    <text class="m" x="1094" y="248" text-anchor="middle" font-size="10" fill="#64748b">speed · size</text>
+    <text class="m" x="1030" y="172" text-anchor="middle" font-size="10" fill="#64748b" transform="rotate(-90 1030 172)">accuracy</text>
+    <circle class="dot" cx="1062" cy="130" r="6" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="3 3"/>
+    <circle class="dot" cx="1084" cy="150" r="6" fill="none" stroke="#93c5fd" stroke-width="2" stroke-dasharray="3 3" style="animation-delay:.4s"/>
+    <circle class="dot" cx="1104" cy="160" r="6" fill="none" stroke="#93c5fd" stroke-width="2" stroke-dasharray="3 3" style="animation-delay:.8s"/>
+    <circle class="dot" cx="1132" cy="190" r="6" fill="none" stroke="#f0abfc" stroke-width="2" stroke-dasharray="3 3" style="animation-delay:1.2s"/>
+  </g>
+</svg>
