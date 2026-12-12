@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=RalF-in&style=for-the-badge&color=0f172a&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-I'm a fresh CSE graduate from Daffodil International University, based in Dhaka and working toward becoming an ML engineer. Most of my time goes into NLP for Bangla: how well pretrained transformers hold up when the test data comes from a domain they never saw in training, and how much accuracy you lose by picking a smaller, faster model.
+I'm a fresh CSE graduate from Daffodil International University, based in Dhaka and working toward becoming an ML engineer. My final-year research looked at Bangla NLP: how well pretrained transformers hold up when the test data comes from a domain they never saw in training, and how much accuracy you lose by picking a smaller, faster model. Right now I'm building Dam Koto, a site that compares branded product prices across shops in Bangladesh.
 
 ## Research
 
@@ -48,7 +48,7 @@ The planogram project was built for CSE437 with AI coding assistants. I set the 
 ## Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,mysql,python,bash,git,github,wordpress,php,vscode&theme=dark" alt="C, Java, MySQL, Python, Bash, Git, GitHub, WordPress, PHP, VS Code">
+  <img src="https://skillicons.dev/icons?i=c,java,mysql,postgres,python,html,css,js,ts,bash,git,github,wordpress,php,vscode&theme=dark" alt="C, Java, MySQL, PostgreSQL, Python, HTML, CSS, JavaScript, TypeScript, Bash, Git, GitHub, WordPress, PHP, VS Code">
 </p>
 
 <p align="center">
