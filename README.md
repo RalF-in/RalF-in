@@ -21,10 +21,10 @@ My final-year design project, with [Khandokar Mortaja Nijul](https://github.com/
 ## Featured projects
 
 <p align="center">
-  <img src="assets/cards/fydp.svg" width="49%" alt="Bangla sentiment across domains">
+  <a href="https://github.com/RalF-in/dam-koto"><img src="assets/cards/damkoto.svg" width="49%" alt="Dam Koto price comparison"></a>
+  <a href="https://github.com/RalF-in/bangla-sentiment-crossdomain"><img src="assets/cards/fydp.svg" width="49%" alt="Bangla sentiment across domains"></a>
   <a href="https://github.com/RalF-in/planogram-compliance"><img src="assets/cards/planogram.svg" width="49%" alt="Planogram compliance"></a>
   <a href="https://github.com/RalF-in/mySQL_Projects"><img src="assets/cards/sql.svg" width="49%" alt="MySQL analytics projects"></a>
-  <a href="https://github.com/RalF-in/tangail-tant-store-showcase"><img src="assets/cards/tangail.svg" width="49%" alt="Tangail Tant Store"></a>
 </p>
 
 The planogram project was built for CSE437 with AI coding assistants. I set the targets, ran the experiments and checked every reported number, and error analysis along the way turned up 2,144 duplicate images in the data.
@@ -39,6 +39,9 @@ The planogram project was built for CSE437 with AI coding assistants. I set the 
 | [RMG-Management-System](https://github.com/RalF-in/RMG-Management-System) | Fabric, supplier and order management for a garments business | Java |
 | [Strings_kapjhap_C](https://github.com/RalF-in/Strings_kapjhap_C) | 21 string-handling programs, mostly written without `string.h` | C |
 | [OS-Algorithms](https://github.com/RalF-in/OS-Algorithms) | Operating-systems algorithms from my CSE324 lab evaluation | C |
+| [Tangail Tant Store](https://github.com/RalF-in/tangail-tant-store-showcase) | Bangla-first online shop for Tangail handloom sarees (showcase, the code is private) | WordPress, PHP |
+| [NIR-design-challenge](https://github.com/RalF-in/NIR-design-challenge) | BRTA website redesign concept for the a2i UI Design Challenge, frontend only | HTML, CSS, JavaScript |
+| [unloop](https://github.com/RalF-in/unloop) | Android app that breaks endless app loops during Focus Mode | Kotlin |
 
 </details>
 
